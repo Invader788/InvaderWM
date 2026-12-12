@@ -38,7 +38,7 @@ exit X (meta + shift + q),
 
 # Version Info 
 
-![LOGO](ArchLinux/Selection_001.png)
+
 
 Change log:
 
@@ -48,22 +48,12 @@ New theming features!
 
 Volume info in dwmblocks
 
+![LOGO](ArchLinux/Selection_001.png)
 # Legal
 License Note: The suckless software configurations are released under the MIT/X11 license. 
 
 
 ## Screenshots
-
-
-
-#![Screenshot2](ArchLinux/Selection_001.bmp)
-
-#![Screenshot2](ArchLinux/m.bmp)
-
-#![Screenshot2](ArchLinux/demo2.bmp)
-
-
-
 
 
 
