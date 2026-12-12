@@ -22,7 +22,7 @@ gsettings set org.gnome.desktop.interface color-scheme 'prefer-dark'
 # Wallpaper
 # --------------------------------------
 
-WALLPAPER="$HOME/.config/wallpapers/f.png"
+WALLPAPER="$HOME/InvaderWM/Archlinux/a.jpg"
 
 if [ -f "$WALLPAPER" ]; then
 
