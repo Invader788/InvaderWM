@@ -1,3 +1,5 @@
+![LOGO](ArchLinux/invaderWM.png)
+
 # Build Instructions
 
 Note: Currently I only have the install script for ArchLinux.
