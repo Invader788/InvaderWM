@@ -1,4 +1,4 @@
-![LOGO](ArchLinux/InvaderWMg)
+![LOGO](ArchLinux/InvaderWM.png)
 
 # Build Instructions
 
