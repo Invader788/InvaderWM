@@ -1,4 +1,4 @@
-![LOGO](ArchLinux/Selection_001.png)
+
 
 # Build Instructions
 
@@ -37,6 +37,8 @@ Push window(s) to the left (meta + h),
 exit X (meta + shift + q),
 
 # Version Info 
+
+![LOGO](ArchLinux/Selection_001.png)
 
 Change log:
 
