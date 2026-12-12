@@ -6,12 +6,12 @@ Note: Currently I only have the install script for ArchLinux.
 
 1. Clone github repository, having git installed on your system.
    ```bash
-   git clone https://github.com/Invader788/archive
+   git clone https://github.com/Invader788/InvaderWM
    ```
 
 2. CD into the archive/ArchLinux directory.
    ```bash
-   cd archive/ArchLinux
+   cd InvaderWM/ArchLinux
    ```
 
 3. Make the install script executable and start the installation
